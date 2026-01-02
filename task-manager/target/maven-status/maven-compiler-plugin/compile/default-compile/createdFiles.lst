@@ -1,0 +1,7 @@
+com\boban\tasks\task\TaskService.class
+com\boban\tasks\task\TaskRepository.class
+com\boban\tasks\TaskManagerApplication.class
+com\boban\tasks\task\TaskController.class
+com\boban\tasks\task\dto\CreateTaskRequest.class
+com\boban\tasks\task\dto\UpdateTaskRequest.class
+com\boban\tasks\task\Task.class
